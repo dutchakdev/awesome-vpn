@@ -40,6 +40,7 @@
 - [wg-ui](https://github.com/EmbarkStudios/wg-ui) - WireGuard user interface.
 - [Drago](https://github.com/seashell/drago) - Connects devices with WireGuard.
 - [Cunicu](https://github.com/cunicu/cunicu) - WireGuard configuration manager.
+- [vps2vpn](https://github.com/xydadada/vps2vpn) - One-click VLESS-REALITY, Hysteria 2 and TUIC server with a multi-user web panel.
 
 ### VPN Services
 - [Tailscale](https://github.com/tailscale/tailscale) - Zero-config VPN using WireGuard.
