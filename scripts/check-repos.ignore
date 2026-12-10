@@ -1,0 +1,4 @@
+# Repositories exempt from the stale check: finished or very stable projects
+# that are still the canonical choice. Archived/missing repos are always reported.
+WireGuard/wgctrl-go          # official WireGuard library, stable API
+WireGuard/wireguard-apple    # official WireGuardKit mirror, rarely updated upstream

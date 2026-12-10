@@ -1,0 +1,31 @@
+name: Report a problem
+description: A dead link, an archived or abandoned project, a wrong description
+title: 'Problem: '
+labels: ['broken-link']
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: Name or link of the entry in the list.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - Link is dead
+        - Project is archived or abandoned
+        - Project moved or was renamed
+        - Description is wrong or outdated
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: New URL, suggested replacement or anything else that helps.

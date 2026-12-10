@@ -1,0 +1,11 @@
+{
+  "config": {
+    "default": true,
+    // Lists are one entry per line, long lines are expected.
+    "MD013": false,
+    // Centered header block and badges.
+    "MD033": { "allowed_elements": ["div", "br", "img", "a"] },
+    "MD041": false
+  },
+  "ignores": ["node_modules", ".github/**"]
+}
