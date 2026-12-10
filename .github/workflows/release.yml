@@ -21,11 +21,5 @@ jobs:
       - name: Semantic Release
         uses: cycjimmy/semantic-release-action@v4
         id: semantic
-        with:
-          branches: |
-            ['main']
-          extra_plugins: |
-            @semantic-release/git
-            @semantic-release/changelog
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
