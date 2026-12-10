@@ -1,0 +1,46 @@
+name: Suggest a resource
+description: Propose a project, library or article for the list
+title: 'Add: '
+labels: ['suggestion']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pull requests are the fastest way to add something. If you prefer an issue, fill in the fields below.
+        Please check the [contribution guidelines](https://github.com/dutchakdev/awesome-vpn/blob/main/CONTRIBUTING.md#what-belongs-here) first.
+
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Source repository or article URL.
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      description: Where in the list it should go.
+      placeholder: Mesh and Overlay Networks
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is worth listing
+      description: What it does and how it differs from entries already in the list.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It is open source and has commits within the last 12 months.
+          required: true
+        - label: It is not already in the list.
+          required: true
