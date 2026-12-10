@@ -1,0 +1,16 @@
+# Link checker config, used locally (`lychee README.md`) and in CI.
+max_concurrency = 16
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+accept = ["200..=299", "429"]
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+
+exclude = [
+  # Sites that reject automated clients even when the page is up.
+  '^https://gitlab\.torproject\.org/',
+  '^https://www\.reddit\.com/',
+  '^https://codeberg\.org/',
+  # Our own badges and pages that need a login.
+  '^https://github\.com/dutchakdev/awesome-vpn/(actions|issues/new)',
+]

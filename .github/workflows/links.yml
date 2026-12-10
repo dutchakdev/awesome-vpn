@@ -1,0 +1,53 @@
+name: Weekly health check
+
+# Every Monday: check all links and the state of every listed GitHub project.
+# Problems are collected into a single open issue labeled "health-report".
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml README.md
+          output: lychee-report.md
+          fail: false
+
+      - name: Check repositories
+        id: repos
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/check-repos.py README.md --stale-days 365 --output repos-report.md
+
+      - name: Open or update the report issue
+        if: steps.lychee.outputs.exit_code != 0 || steps.repos.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "Automated weekly check. Fix or remove the entries below, then close this issue."
+            echo
+            [ -f repos-report.md ] && cat repos-report.md && echo
+            [ -f lychee-report.md ] && cat lychee-report.md
+          } > body.md
+          gh label create health-report --color d93f0b --description "Automated link and repository report" 2>/dev/null || true
+          number=$(gh issue list --label health-report --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file body.md
+          else
+            gh issue create --title "Weekly health report" --label health-report --assignee dutchakdev --body-file body.md
+          fi
