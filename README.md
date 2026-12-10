@@ -171,6 +171,7 @@ flowchart LR
 - [Netmaker](https://github.com/gravitl/netmaker) - Platform for WireGuard networks across clouds, sites and devices.
 - [Tailscale](https://github.com/tailscale/tailscale) - Mesh VPN client and daemon built on WireGuard.
 - [tinc](https://github.com/gsliepen/tinc) - Mesh VPN daemon that has been around since 1998.
+- [Tunnet](https://github.com/tunnetio/Tunnet) - Mesh networking where the control plane, relays and dashboard are all open and self-hostable.
 - [Yggdrasil](https://github.com/yggdrasil-network/yggdrasil-go) - Encrypted IPv6 overlay with scalable routing.
 - [ZeroTier](https://github.com/zerotier/ZeroTierOne) - Virtual Ethernet switch across the internet.
 
@@ -310,6 +311,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 
 ### Ready-to-Use Tools
 
+- [Caspian-BYOC](https://github.com/Iman/caspian) - Turns a PC, Mac or Raspberry Pi into a Wi-Fi hotspot that sends every connected device through your Xray tunnel.
 - [Geph](https://github.com/geph-official/geph5) - Censorship-resistant VPN with a free tier.
 - [Lantern](https://github.com/getlantern/lantern) - Censorship-circumvention app for all major platforms.
 - [Outline SDK](https://github.com/OutlineFoundation/outline-sdk) - Go SDK for building tools that resist network interference.
