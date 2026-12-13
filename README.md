@@ -322,6 +322,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 ### Proxy Clients
 
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - Desktop GUI for mihomo, built with Tauri.
+- [Cyber6](https://github.com/6ixbidev/Cyber6-Android) - Android and Windows client for V2Ray, WireGuard/AmneziaWG and MASQUE with endpoint scanning and Smart Connect.
 - [Hiddify](https://github.com/hiddify/hiddify-app) - Multi-platform client for sing-box, Xray, Hysteria and TUIC configs.
 - [Throne](https://github.com/throneproj/Throne) - Cross-platform GUI on top of sing-box, formerly NekoRay.
 - [v2rayN](https://github.com/2dust/v2rayN) - GUI client for Windows, Linux and macOS for Xray and sing-box.
