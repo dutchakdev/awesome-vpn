@@ -484,6 +484,7 @@ Building blocks for writing your own VPN clients, servers and network tools.
 - [BrowserLeaks WebRTC](https://browserleaks.com/webrtc) - Checks whether WebRTC exposes your real IP.
 - [DNS Leak Test](https://www.dnsleaktest.com/) - Shows which DNS resolvers your queries go through.
 - [IPLeak](https://ipleak.net/) - IP, DNS, WebRTC and torrent leak checks on one page.
+- [jms-speedtest](https://github.com/justmysocks-guide/jms-speedtest) - Measures latency, packet loss and AI/streaming unlock status across Just My Socks proxy nodes.
 - [Mullvad Connection Check](https://mullvad.net/en/check) - Checks for IP, DNS and WebRTC leaks.
 - [OONI Probe](https://github.com/ooni/probe-cli) - Measures internet censorship, including blocking of VPN and circumvention tools.
 
