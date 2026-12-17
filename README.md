@@ -311,7 +311,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 
 ### Ready-to-Use Tools
 
-- [Aether Next](https://github.com/deathline94/aether-next) - Free Windows and Android client for MASQUE, WireGuard, Gool, Tor and Psiphon with anti-DPI obfuscation and no server, config or account needed.
+- [Aether Next](https://github.com/deathline94/aether-next) - Windows and Android app for the [Aether](https://github.com/CluvexStudio/Aether) MASQUE/WARP core, with WireGuard, Tor and Psiphon carriers and anti-DPI obfuscation. No server or account needed.
 - [Caspian-BYOC](https://github.com/Iman/caspian) - Turns a PC, Mac or Raspberry Pi into a Wi-Fi hotspot that sends every connected device through your Xray tunnel.
 - [Geph](https://github.com/geph-official/geph5) - Censorship-resistant VPN with a free tier.
 - [Lantern](https://github.com/getlantern/lantern) - Censorship-circumvention app for all major platforms.
