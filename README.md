@@ -169,6 +169,7 @@ flowchart LR
 - [Nebula](https://github.com/slackhq/nebula) - Overlay network from Slack with certificate-based identity.
 - [NetBird](https://github.com/netbirdio/netbird) - WireGuard mesh with SSO, access policies and a self-hostable control plane.
 - [Netmaker](https://github.com/gravitl/netmaker) - Platform for WireGuard networks across clouds, sites and devices.
+- [Rayfish](https://github.com/rayfish/rayfish) - Peer-to-peer mesh VPN over iroh with DHT discovery, identity-based IPv6 addresses and Magic DNS, with no control server.
 - [Tailscale](https://github.com/tailscale/tailscale) - Mesh VPN client and daemon built on WireGuard.
 - [tinc](https://github.com/gsliepen/tinc) - Mesh VPN daemon that has been around since 1998.
 - [Tunnet](https://github.com/tunnetio/Tunnet) - Mesh networking where the control plane, relays and dashboard are all open and self-hostable.
