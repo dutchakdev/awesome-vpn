@@ -241,6 +241,7 @@ Small services that run on a Tailscale or Headscale network and use it for ident
 ### Mobile
 
 - [Rethink](https://github.com/celzero/rethink-app) - Android firewall and DNS client that can route apps through WireGuard.
+- [TunXBox](https://github.com/LeonidYasin/TunXBox) - Android TV and phone VPN/proxy client built on sing-box and ByeDPI with LAN diagnostics and QR transfer.
 - [WG Tunnel](https://github.com/wgtunnel/android) - WireGuard and AmneziaWG client for Android with auto-tunneling by Wi-Fi.
 - [WireGuard for Android](https://github.com/WireGuard/wireguard-android) - Official Android app.
 
