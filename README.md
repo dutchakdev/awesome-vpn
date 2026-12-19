@@ -327,6 +327,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 - [Cyber6](https://github.com/6ixbidev/Cyber6-Android) - Android client for Xray, WireGuard/AmneziaWG and MASQUE with endpoint scanning and per-app routing. A [Windows](https://github.com/6ixbidev/Cyber6-Windows) version is also available.
 - [Hiddify](https://github.com/hiddify/hiddify-app) - Multi-platform client for sing-box, Xray, Hysteria and TUIC configs.
 - [Throne](https://github.com/throneproj/Throne) - Cross-platform GUI on top of sing-box, formerly NekoRay.
+- [V2pn](https://github.com/Piwqust/V2pn) - Fork of v2rayN for Windows and macOS with a simpler one-window interface, a kill switch and signed self-updates.
 - [v2rayN](https://github.com/2dust/v2rayN) - GUI client for Windows, Linux and macOS for Xray and sing-box.
 - [v2rayNG](https://github.com/2dust/v2rayNG) - Android client for Xray and V2Ray.
 
