@@ -514,6 +514,7 @@ Building blocks for writing your own VPN clients, servers and network tools.
 ### Infrastructure and Teams
 
 - [OpenVPN HOWTO](https://openvpn.net/community-docs/how-to/) - Classic community guide to OpenVPN server setup and PKI.
+- [OpenVPN vs WireGuard: Technical Comparison](https://www.vpnsmith.com/en/blog/openvpn-vs-wireguard-technical-comparison-2026) - Ciphers, handshake, kernel versus userspace and a reproducible iperf3 benchmark to run on your own VPS.
 - [Primary WireGuard Topologies](https://www.procustodibus.com/blog/2020/10/wireguard-topologies/) - Point-to-point, hub-and-spoke, point-to-site and site-to-site layouts.
 - [strongSwan Documentation](https://docs.strongswan.org/docs/latest/index.html) - Configuration reference and examples for IPsec gateways.
 - [WireGuard on the Arch Wiki](https://wiki.archlinux.org/title/WireGuard) - Practical reference for configs, routing and troubleshooting. See also [OpenVPN](https://wiki.archlinux.org/title/OpenVPN) and [strongSwan](https://wiki.archlinux.org/title/StrongSwan).
