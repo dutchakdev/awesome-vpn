@@ -370,7 +370,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 - [GOST](https://github.com/go-gost/gost) - Tunnel and proxy toolkit with many protocols.
 - [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) - Fast tun2socks for Linux, Android, iOS and macOS.
 - [Privoxy](https://www.privoxy.org/) - Filtering HTTP proxy.
-- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Checks public or your own HTTP/SOCKS proxies against a chosen site and serves the working ones on one rotating local HTTP/SOCKS5 port, with Clash and sing-box export.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Finds free proxies, checks them on the site you need and exports the working ones for Clash and sing-box.
 - [ProxyChains-NG](https://github.com/rofl0r/proxychains-ng) - Forces any program's TCP connections through proxies.
 - [Squid](https://github.com/squid-cache/squid) - Caching forward proxy.
 - [tinyproxy](https://github.com/tinyproxy/tinyproxy) - Light HTTP/HTTPS proxy daemon.
