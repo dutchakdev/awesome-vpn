@@ -484,6 +484,7 @@ Building blocks for writing your own VPN clients, servers and network tools.
 
 ## Testing and Measurement
 
+- [AnonymFlow DNS Leak Test](https://anonymflow.com/en/tools/dns-leak-test) - Runs four single-use lookups and names the resolvers that answered, so you can see if DNS leaves the tunnel.
 - [BrowserLeaks WebRTC](https://browserleaks.com/webrtc) - Checks whether WebRTC exposes your real IP.
 - [DNS Leak Test](https://www.dnsleaktest.com/) - Shows which DNS resolvers your queries go through.
 - [IPLeak](https://ipleak.net/) - IP, DNS, WebRTC and torrent leak checks on one page.
