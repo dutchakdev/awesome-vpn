@@ -345,6 +345,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 - [MASQ](https://github.com/MASQ-Project/Node) - Mesh network node that mixes VPN and Tor ideas.
 - [Mysterium Node](https://github.com/mysteriumnetwork/node) - Node software for a peer-to-peer VPN network.
 - [Nym](https://github.com/nymtech/nym) - Mixnet that protects against traffic analysis by global observers.
+- [URnetwork](https://github.com/urnetwork/connect) - Client and provider engine for a peer-to-peer VPN whose traffic exits through members' devices.
 
 **[⬆ back to top](#contents)**
 
