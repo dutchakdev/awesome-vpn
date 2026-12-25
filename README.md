@@ -329,6 +329,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 - [Throne](https://github.com/throneproj/Throne) - Cross-platform GUI on top of sing-box, formerly NekoRay.
 - [v2rayN](https://github.com/2dust/v2rayN) - GUI client for Windows, Linux and macOS for Xray and sing-box.
 - [v2rayNG](https://github.com/2dust/v2rayNG) - Android client for Xray and V2Ray.
+- [Veloce](https://github.com/frank-vpl/Veloce) - Android client powered by the Hiddify and Aether cores, with Cloudflare WARP profiles and region routing. A [desktop version](https://github.com/frank-vpl/Veloce-Desktop) for Windows, Linux and macOS is also available.
 
 ### Server Panels
 
