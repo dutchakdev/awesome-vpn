@@ -323,6 +323,7 @@ Local tools that alter packets so DPI cannot classify them. No remote server nee
 
 ### Proxy Clients
 
+- [Carbon](https://github.com/sinamp00/Carbon) - Android client for censorship circumvention with built-in MASQUE and WireGuard connection options, custom server imports and per-app routing.
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - Desktop GUI for mihomo, built with Tauri.
 - [Cyber6](https://github.com/6ixbidev/Cyber6-Android) - Android client for Xray, WireGuard/AmneziaWG and MASQUE with endpoint scanning and per-app routing. A [Windows](https://github.com/6ixbidev/Cyber6-Windows) version is also available.
 - [Hiddify](https://github.com/hiddify/hiddify-app) - Multi-platform client for sing-box, Xray, Hysteria and TUIC configs.
