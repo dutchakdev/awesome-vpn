@@ -236,6 +236,7 @@ Small services that run on a Tailscale or Headscale network and use it for ident
 - [Pritunl Client](https://github.com/pritunl/pritunl-client) - OpenVPN and WireGuard client for Pritunl servers.
 - [Tunnelblick](https://github.com/Tunnelblick/Tunnelblick) - OpenVPN client for macOS.
 - [vortix](https://github.com/Harry-kp/vortix) - Terminal UI for WireGuard and OpenVPN tunnels.
+- [WallWeb VPN](https://github.com/feri437/WallWeb) - Free open-source AGPL-3.0 VPN for Android and Windows.
 - [WireGuard](https://www.wireguard.com/install/) - Official apps for Windows, macOS, iOS, Android and Linux.
 
 ### Mobile
