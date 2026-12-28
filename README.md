@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Awesome VPN [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
